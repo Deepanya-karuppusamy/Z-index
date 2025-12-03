@@ -1,0 +1,28 @@
+.outdiv{
+ position: relative;
+}
+.hw{
+ text-align: center;
+ color:purple;
+ text-decoration:underline black wavy 2px;
+}
+.imgout{
+ position: absolute;
+ z-index: -1;
+ top: 0;
+ left: 500px;
+}
+.indiv{
+ position: relative;
+ top: 100px;
+}
+
+.imgin{
+ position: absolute;
+ z-index: 1;
+ top: 60px;
+ left: 500px;
+}
+p{
+    color:chocolate;
+}
